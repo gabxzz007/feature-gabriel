@@ -1,5 +1,4 @@
 <?php
-// Inicia a sessão para que o array persista entre os carregamentos de página
 session_start();
 
 // --- INICIALIZAÇÃO ---
